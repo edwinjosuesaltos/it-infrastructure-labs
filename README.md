@@ -28,7 +28,7 @@ A practical learning portfolio for IT infrastructure, systems administration, ne
 | Linux Infrastructure Mastery | Ubuntu | Learning in progress — publication pending |
 | Docker Infrastructure | Docker / Portainer | Learning in progress — publication pending |
 
-[Existing EVE-NG documentation](computer-networking-labs/eve-ng/)
+[Existing EVE-NG documentation](02-networking/eve-ng/)
 
 ## 04 / Learning Roadmap
 

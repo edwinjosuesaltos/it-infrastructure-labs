@@ -8,7 +8,7 @@ Complete the Infrastructure Mastery learning sequence before starting another im
 |---|---|---|---|
 | 1 | Linux Administration | In progress | Consolidate socket, service, SSH and firewall exercises |
 | 2 | Docker Infrastructure | In progress | Finish network inspection and understand Compose |
-| 3 | Networking / EVE-NG | Existing labs; review pending | Review and separate LAB 01 and LAB 02 |
+| 3 | Networking / EVE-NG | Existing labs; review pending | Review separated LAB 01 and LAB 02; reproduce and validate |
 | 4 | Cloud Computing | Planned documentation | Prepare sanitized architecture notes |
 | 5 | Cybersecurity | Planned learning track | Define a controlled security lab |
 | 6 | Identity Management | Planned documentation | Define an isolated identity exercise |
