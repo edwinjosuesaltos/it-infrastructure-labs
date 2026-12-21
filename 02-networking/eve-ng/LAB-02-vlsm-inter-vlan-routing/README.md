@@ -96,9 +96,41 @@ Historical notes report the following checks (not independently revalidated):
 - Routing Table Integrity: Verified using show ip route, confirming all VLSM subnets are correctly learned and reachable.
 - Switchport Status: Verified via show vlan brief to ensure correct port-to-VLAN mapping.
 
-## Evidence
+## Visual Evidence
 
-[Historical screenshot references](evidence/README.md) — review before publishing images.
+Historical lab captures; not a new validation run. Browser chrome and desktop details are omitted where practical.
+
+### Network Topology
+
+EVE-NG topology with core router, distribution switch and three endpoints.
+
+![01-network-topology](evidence/01-network-topology.png)
+
+### Router Subinterfaces
+
+Router subinterfaces for VLANs 10, 20, 30 and 99 shown up/up.
+
+![02-router-subinterfaces](evidence/02-router-subinterfaces.png)
+
+### Operations Gateway Test
+
+Operations endpoint addressing and successful gateway ping.
+
+![03-operations-gateway-test](evidence/03-operations-gateway-test.png)
+
+### Guest Gateway Test
+
+Guest endpoint console and gateway connectivity test.
+
+![04-guest-gateway-test](evidence/04-guest-gateway-test.png)
+
+### Administration Gateway Test
+
+Administration endpoint addressing and successful gateway ping.
+
+![05-administration-gateway-test](evidence/05-administration-gateway-test.png)
+
+One historical screenshot remains unavailable in the supplied archive. These captures do not establish inter-VLAN connectivity or isolation.
 
 ## Review checkpoint
 

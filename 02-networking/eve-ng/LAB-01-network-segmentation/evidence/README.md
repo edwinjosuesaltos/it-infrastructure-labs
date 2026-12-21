@@ -1,3 +1,5 @@
 # Historical evidence
 
-Original GitHub attachment references are retained in the private review copy supplied separately. Screenshots are not included in the source ZIP and have not been inspected for sensitive information.
+See the [lab README](../README.md) for captions and interpretation. Captures are historical; no new tests were performed.
+
+- [01-topology-and-connectivity](01-topology-and-connectivity.png)

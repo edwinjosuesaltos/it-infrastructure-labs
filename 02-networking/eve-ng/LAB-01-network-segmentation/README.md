@@ -133,9 +133,15 @@ line vty 0 4
 
 
 
-## Evidence
+## Visual Evidence
 
-[Historical screenshot references](evidence/README.md) — review before publishing images.
+Historical lab captures; not a new validation run. Browser chrome and desktop details are omitted where practical.
+
+### Topology And Connectivity
+
+Topology and historical console results. PC1 receives five ICMP replies from 8.8.8.8; switch-originated ping and SSH attempts fail.
+
+![01-topology-and-connectivity](evidence/01-topology-and-connectivity.png)
 
 ## Review checkpoint
 
