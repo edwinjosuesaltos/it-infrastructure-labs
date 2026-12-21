@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" role="img" aria-label="EDWIN.SN IT Infrastructure Labs">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#52615B" stroke-opacity=".23"/></pattern></defs>
+<rect width="1000" height="310" rx="16" fill="#182422"/><rect width="1000" height="310" rx="16" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="48" y="52" font-size="19" letter-spacing="4" fill="#D5A54A">EDWIN.SN / TECHNICAL LAB</text><text x="48" y="126" font-size="55" font-weight="bold" fill="#FFFFFF">IT Infrastructure</text><text x="48" y="190" font-size="55" font-weight="bold" fill="#FFFFFF">Labs</text><text x="50" y="258" font-size="17" letter-spacing="2" fill="#D5A54A">LEARN · BUILD · VALIDATE · DOCUMENT</text></g>
+<g fill="#263A33" stroke="#D5A54A" stroke-width="2"><rect x="735" y="65" width="210" height="48" rx="7"/><rect x="735" y="131" width="210" height="48" rx="7"/><rect x="735" y="197" width="210" height="48" rx="7"/></g><g fill="#D5A54A"><circle cx="757" cy="89" r="5"/><circle cx="757" cy="155" r="5"/><circle cx="757" cy="221" r="5"/></g><path d="M780 89H920M780 155H920M780 221H920" stroke="#52615B" stroke-width="5"/>
+</svg>
