@@ -28,3 +28,13 @@ Complete the Infrastructure Mastery learning sequence before starting another im
 ## Session checkpoint
 
 At the end of each session, record the last completed task, outstanding questions, next action and relevant evidence. Do not mark planned work as completed.
+
+## Repository navigation
+
+- [Systems Administration](01-systems/)
+- [Networking](02-networking/)
+- [Cloud Computing](03-cloud/)
+- [Cybersecurity](04-cybersecurity/)
+- [Containers](05-containers/)
+- [Automation](06-automation/)
+- [Learning Resources](07-learning-resources/)

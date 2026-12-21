@@ -10,14 +10,13 @@ A practical learning portfolio for IT infrastructure, systems administration, ne
 
 | Track | Scope |
 |---|---|
-| Linux Administration | Services, permissions, processes and shell tools |
-| Networking | TCP/IP, VLANs, routing and segmentation |
-| Cloud Computing | Cloud architecture and secure connectivity |
-| Docker & Containers | Images, Compose, networks and storage |
-| Cybersecurity | Hardening, monitoring and security assessment |
-| Identity Management | Microsoft 365, Entra ID and access controls |
-| Automation | Bash, Python, APIs and workflows |
-| Backup & Recovery | Integrity, encryption and isolated recovery tests |
+| [Systems Administration](01-systems/) | Linux and Windows administration |
+| [Networking](02-networking/) | Routing, switching and segmentation |
+| [Cloud Computing](03-cloud/) | OCI, Azure and AWS |
+| [Cybersecurity](04-cybersecurity/) | Hardening, identity and defensive security |
+| [Containers](05-containers/) | Docker, Compose and Portainer |
+| [Automation](06-automation/) | Bash, Python, APIs and n8n |
+| [Learning Resources](07-learning-resources/) | Technical English and guided study |
 
 ## 03 / Laboratory Inventory
 
