@@ -38,3 +38,4 @@ At the end of each session, record the last completed task, outstanding question
 - [Containers](05-containers/)
 - [Automation](06-automation/)
 - [Learning Resources](07-learning-resources/)
+- [Troubleshooting & Knowledge Base](08-troubleshooting/)

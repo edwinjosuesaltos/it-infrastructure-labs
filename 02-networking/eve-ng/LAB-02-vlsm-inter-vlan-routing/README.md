@@ -1,14 +1,17 @@
 # LAB 02 Segmented Corporate Network Implementation (VLSM & Inter-VLAN Routing)
 
+**EDWIN.SN / NETWORKING LAB** · Historical evidence — revalidation required
+
+
 **Status:** Historical lab — review and reproduction pending.
 
 Configuration excerpts are incomplete, not production-ready. Replace `<LAB_SECRET>` locally; never commit real credentials. VLANs separate broadcast domains but do not enforce inter-VLAN access policy without ACLs or firewall rules.
 
 
-## 📝 Project Overview
+## Project Overview
 This project demonstrates the design and deployment of a scalable corporate network infrastructure. Utilizing a **$172.16.0.0/16$** base network, I implemented a **Variable Length Subnet Masking (VLSM)** scheme to optimize IP address allocation. The environment was emulated using **EVE-NG Professional** with authentic **Cisco IOL (IOS on Linux)** images to ensure Cisco IOS behavior.
 
-## 🎯 Key Objectives
+## Key Objectives
 * **Efficient Addressing**: Minimize IP waste using VLSM calculations based on host requirements.
 * **Network Segmentation**: Deploy VLANs to isolate broadcast domains and separate broadcast domains.
 * **Inter-VLAN Routing**: Implement a "Router-on-a-Stick" configuration via IEEE 802.1Q trunking.
@@ -16,7 +19,7 @@ This project demonstrates the design and deployment of a scalable corporate netw
 
 ---
 
-## 🗺️ Network Topology
+## Network Topology
 The topology follows a hierarchical design consisting of a Core Router, a Distribution Switch, and multiple departmental Virtual PCs (VPCS).
 
 
@@ -29,7 +32,7 @@ The topology follows a hierarchical design consisting of a Core Router, a Distri
 
 ---
 
-## 🧮 VLSM Addressing Plan
+## VLSM Addressing Plan
 The network was segmented based on specific host requirements, prioritizing the largest subnets to maintain contiguous addressing and efficiency.
 
 | Department | VLAN | Required Hosts | Subnet ID | CIDR / Mask | Default Gateway |
@@ -41,7 +44,7 @@ The network was segmented based on specific host requirements, prioritizing the 
 
 ---
 
-## 🛠️ Configuration Highlights
+## Configuration Highlights
 
 ### 1. R1-CORE (Gateway & SSH Security)
 Configured with logical sub-interfaces for routing and hardened with RSA-2048 host keys for secure SSH access.
@@ -88,7 +91,7 @@ interface Ethernet0/0
  description TRUNK_TO_CORE
 ```
 
-### 🧪 Verification & Proof of Concept
+### Verification & Proof of Concept
 Historical notes report the following checks (not independently revalidated):
 
 - Inter-VLAN Connectivity: Confirmed via ICMP Echo Requests (ping) between PC-Operations ($172.16.0.10$) and PC-Administration ($172.16.2.140$).
@@ -135,3 +138,5 @@ One historical screenshot remains unavailable in the supplied archive. These cap
 ## Review checkpoint
 
 Verify all four VLANs, missing gateway subinterfaces, trunk membership and endpoint masks. Reproduce routing and test access policies.
+
+[Networking lab index](../README.md) · [Repository home](../../../README.md)

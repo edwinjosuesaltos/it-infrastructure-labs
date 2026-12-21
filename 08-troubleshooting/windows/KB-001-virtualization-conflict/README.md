@@ -66,3 +66,5 @@ See [historical screenshots](evidence/README.md). These document the original tr
 - [Microsoft — Virtualization-based security](https://learn.microsoft.com/en-us/windows-hardware/design/device-experiences/oem-vbs)
 - [Microsoft — Configure Credential Guard](https://learn.microsoft.com/en-us/windows/security/identity-protection/credential-guard/configure)
 - [EDWIN.SN](https://edwinsn.com)
+
+[Knowledge base index](../../README.md) · [Repository home](../../../README.md)

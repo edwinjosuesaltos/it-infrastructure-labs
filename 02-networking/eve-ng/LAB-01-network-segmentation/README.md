@@ -1,4 +1,7 @@
-# 🏢 LAB 01: Enterprise Network Segmentation (L2/L3) & Internet Access
+# LAB 01: Enterprise Network Segmentation (L2/L3) & Internet Access
+
+**EDWIN.SN / NETWORKING LAB** · Historical evidence — revalidation required
+
 
 **Status:** Historical lab — review and reproduction pending.
 
@@ -6,7 +9,7 @@ Configuration excerpts are incomplete, not production-ready. Replace `<LAB_SECRE
 
 
 
-## 📌 Project Overview
+## Project Overview
 This project simulates a corporate branch network environment using **Cisco IOL** within **EVE-NG**. The primary objective was to design a scalable "Collapsed Core" architecture that segments departmental traffic, provides inter-VLAN routing, and enables Internet access via NAT.
 
 Additionally, a secure management plane was implemented using SSHv2 and a "Jump Host" methodology to access internal Layer 2 devices.
@@ -19,7 +22,7 @@ Additionally, a secure management plane was implemented using SSHv2 and a "Jump 
 
 ---
 
-## 🗺️ Network Topology & Addressing
+## Network Topology & Addressing
 
 ### IP Schema (Addressing Table)
 
@@ -35,7 +38,7 @@ Additionally, a secure management plane was implemented using SSHv2 and a "Jump 
 
 ---
 
-## ⚙️ Configuration Snippets
+## Configuration Snippets
 
 ### 1. Router Configuration (R1)
 **Feature: Router-on-a-Stick & NAT**
@@ -95,7 +98,7 @@ interface Vlan99
 ! Default gateway required for SSH replies
 ip default-gateway 10.1.99.1
 ```
-### 🔧 Troubleshooting Log
+### Troubleshooting Log
 During the deployment, a connectivity issue was encountered.
 This section details the diagnosis and resolution.
 
@@ -113,7 +116,7 @@ SW1(config-if)# switchport mode trunk
 ```
 - **Outcome: Layer 3 connectivity was restored immediately.**
 
-### ✅ Security Configuration (SSHv2)
+### Security Configuration (SSHv2)
 **Feature: Secure Remote Management Applied to both R1 and SW1 to enforce encrypted management sessions.**
 ```cisco
 ! -- DOMAIN & CRYPTO KEYS --
@@ -146,3 +149,5 @@ Topology and historical console results. PC1 receives five ICMP replies from 8.8
 ## Review checkpoint
 
 Verify WAN DHCP/default route, management subinterface, access ports, SSHv2 and NAT. Test permitted and denied flows; historical notes do not establish access isolation.
+
+[Networking lab index](../README.md) · [Repository home](../../../README.md)

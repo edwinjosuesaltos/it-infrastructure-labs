@@ -2,6 +2,10 @@
 
 <p align="center"><a href="https://edwinsn.com">Professional Website</a> · <a href="https://github.com/edwinjosuesaltos">GitHub Profile</a> · Winnipeg, Canada</p>
 
+# IT Infrastructure Labs
+
+**Practical learning · Technical evidence · Reproducible documentation**
+
 ## 01 / Mission
 
 A practical learning portfolio for IT infrastructure, systems administration, networking and security. This repository documents controlled experiments, technical evidence and lessons learned as part of the EDWIN.SN technology ecosystem.
@@ -17,17 +21,24 @@ A practical learning portfolio for IT infrastructure, systems administration, ne
 | [Containers](05-containers/) | Docker, Compose and Portainer |
 | [Automation](06-automation/) | Bash, Python, APIs and n8n |
 | [Learning Resources](07-learning-resources/) | Technical English and guided study |
+| [Troubleshooting & Knowledge Base](08-troubleshooting/) | Incident diagnosis and recovery |
 
 ## 03 / Laboratory Inventory
 
 | Laboratory | Platform | Status |
 |---|---|---|
-| LAB 01 — Enterprise Network Segmentation | EVE-NG | Existing evidence — review pending |
-| LAB 02 — VLSM & Inter-VLAN Routing | EVE-NG | Existing evidence — review pending |
+| [LAB 01 — Enterprise Network Segmentation](02-networking/eve-ng/LAB-01-network-segmentation/) | EVE-NG | Existing evidence — review pending |
+| [LAB 02 — VLSM & Inter-VLAN Routing](02-networking/eve-ng/LAB-02-vlsm-inter-vlan-routing/) | EVE-NG | Existing evidence — review pending |
 | Linux Infrastructure Mastery | Ubuntu | Learning in progress — publication pending |
 | Docker Infrastructure | Docker / Portainer | Learning in progress — publication pending |
 
 [Existing EVE-NG documentation](02-networking/eve-ng/)
+
+### Knowledge base
+
+| Article | Status |
+|---|---|
+| [KB-001 — Windows Virtualization Conflict](08-troubleshooting/windows/KB-001-virtualization-conflict/) | Historical — revalidation required |
 
 ## 04 / Learning Roadmap
 
